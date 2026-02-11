@@ -1,0 +1,34 @@
+﻿<Window x:Class="WpfAppPr9_10.Windows.ShowWeatherAtTimeWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfAppPr9_10.Windows"
+        mc:Ignorable="d"
+        Title="Просмотр погоды"
+        Height="265"
+        Width="568"
+        MinHeight="260"
+        MinWidth="285"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid>
+        <Label x:Name="labelContent"
+               HorizontalContentAlignment="Center"
+               Content="Просмотр погоды"
+               Margin="0,9,0,0"
+               VerticalAlignment="Top"
+               FontSize="14"
+               FontWeight="Bold" />
+
+        <ScrollViewer Margin="0,40,0,0"
+                      VerticalScrollBarVisibility="Auto"
+                      HorizontalScrollBarVisibility="Disabled">
+            <WrapPanel x:Name="wrapPanelWeather"
+                       Height="Auto"
+                       Width="Auto"
+                       Orientation="Horizontal"
+                       HorizontalAlignment="Center" />
+        </ScrollViewer>
+    </Grid>
+</Window>

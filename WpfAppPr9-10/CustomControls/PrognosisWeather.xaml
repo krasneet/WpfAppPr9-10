@@ -1,0 +1,80 @@
+﻿<UserControl x:Class="WpfAppPr9_10.CustomControls.PrognosisWeather"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:WpfAppPr9_10.CustomControls"
+              mc:Ignorable="d"
+             x:Name="PrognosisWeatherControl"
+             Background="#FFE8E8E8"
+             Height="184"
+             Width="259"
+             MouseLeave="PrognosisWeatherControl_MouseLeave">
+    <Grid MouseRightButtonDown="Grid_MouseRightButtonDown">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <Label Content="ID"
+               Grid.Row="0"
+               Grid.Column="0"
+               Margin="21,31,0,0"
+               VerticalAlignment="Top"
+               Height="37"
+               FontSize="16"
+               FontWeight="SemiBold" />
+
+        <Label x:Name="label_ID"
+               Content="IDData"
+               Grid.Row="0"
+               Grid.Column="1"
+               Margin="10,31,0,0"
+               VerticalAlignment="Top"
+               HorizontalAlignment="Left"
+               Height="37"
+               Width="130"
+               FontSize="16" />
+
+        <Label Content="Дата"
+               Grid.Row="1"
+               Grid.Column="0"
+               Margin="21,0,0,0"
+               VerticalAlignment="Center"
+               Height="38"
+               FontSize="16"
+               FontWeight="SemiBold" />
+
+        <Label x:Name="label_Date"
+               Content="DateData"
+               Grid.Row="1"
+               Grid.Column="1"
+               Margin="10,0,0,0"
+               VerticalAlignment="Center"
+               HorizontalAlignment="Left"
+               Height="36"
+               Width="130"
+               FontSize="16" />
+
+        <Button x:Name="buttonShowWeather"
+                Grid.Row="2"
+                Grid.Column="0"
+                Grid.ColumnSpan="2"
+                Background="White"
+                Content="Показать погоду"
+                Margin="50,15,51,0"
+                VerticalAlignment="Top"
+                HorizontalAlignment="Center"
+                Height="40"
+                Width="158"
+                FontSize="14"
+                FontWeight="Medium"
+                Click="buttonShowWeather_Click" />
+
+    </Grid>
+</UserControl>
